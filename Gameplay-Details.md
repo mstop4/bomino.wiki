@@ -1,0 +1,28 @@
+# Rotation System
+
+By default, the game uses the _Bomino Rotation System_ (_BMRS_), a hybrid of SRS and BPS rotation system with modifications:
+
+* ![Fours](https://raw.githubusercontent.com/mstop4/bomino/main/img/fours.png) <br/>
+use SRS rotations and kicks, with symmetrical kicks for I. Odoes not rotate or kick.
+
+<br/>
+
+* ![Not Fours](https://raw.githubusercontent.com/mstop4/bomino/main/img/notfours.png) <br/>
+use BPS rotations with SRS-inspired kicks. Monomino and X do not rotate or kick.
+
+
+# Movement Behaviours
+* **Delayed Auto Shift (DAS):** 10f
+* **Auto Repeat Rate (ARR):** 2f
+* **Entry Delay (ARE):** 0f
+* **Lock Delay:** 30f
+* **Max Lock Resets:** 15
+* **Merge Bomb Delay:** 30f
+* **Soft Drop Gravity Multiplier:** 20x
+
+# Clear Delays
+* **Line Count Delay:** 10f * n + 15f, where n is the number of lines counted
+* **Detonation Delay:** 30f
+* **Explosion Time:** 31f
+* **Coyote Time:** 15f
+* **Cascade Time:** 1.5f per cell
