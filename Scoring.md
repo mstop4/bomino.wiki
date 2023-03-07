@@ -2,6 +2,8 @@
 
 ## Line Fills
 
+Lines with and without bombs are scored the same.
+
 |Lines|Points| 
 |-----|------|
 |1|0|
@@ -54,3 +56,8 @@ All pieces except ![O1](https://raw.githubusercontent.com/mstop4/bomino/main/img
 |14|800|
 |15|900|
 |16+|999|
+
+## Other
+
+|Big Bomb Formation|1|
+|---|---|
