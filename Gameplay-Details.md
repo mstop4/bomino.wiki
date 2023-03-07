@@ -1,15 +1,17 @@
 # Rotation System
 
-By default, the game uses the _Bomino Rotation System_ (_BMRS_), a hybrid of SRS and BPS rotation system with modifications:
-
-* ![Fours](https://raw.githubusercontent.com/mstop4/bomino/main/img/fours.png) <br/>
-These use SRS rotations and kicks, with symmetrical kicks for I. Odoes not rotate or kick.
+By default, the game uses the Bomino Rotation System (BMRS), a hybrid of SRS and BPS rotation system with modifications:
 
 <br/>
 
-* ![Not Fours](https://raw.githubusercontent.com/mstop4/bomino/main/img/notfours.png) <br/>
+![Fours](https://raw.githubusercontent.com/mstop4/bomino/main/img/fours.png) <br/>
+These use SRS rotations and kicks, with symmetrical kicks for I. O does not rotate or kick.
+<br/>
+
+![Not Fours](https://raw.githubusercontent.com/mstop4/bomino/main/img/notfours.png) <br/>
 These use BPS rotations with SRS-inspired kicks. Monomino and X do not rotate or kick.
 
+**Note:** BMRS is still a work in progress and may change in future versions.
 
 # Movement Behaviours
 * **Delayed Auto Shift (DAS):** 10f
