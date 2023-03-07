@@ -1,5 +1,3 @@
-# Piece Trial / Contest
-
 ## Line Fills
 
 Lines with and without bombs are scored the same.
