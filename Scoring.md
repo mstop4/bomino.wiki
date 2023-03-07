@@ -23,9 +23,9 @@
 
 ## Twists
 
-In BMRS, all pieces except O1, O, and X can perform full spins (e.g. T-Spin).
+In BMRS, all pieces except ![O1](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20o1.png), ![O](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20o.png), and ![X](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20x.png) can perform full spins (e.g. T-Spin).
 
-All pieces except O1, O, X, F, R, and I2 can perform spin minis (e.g. L-Spin Mini).
+All pieces except ![O1](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20o1.png), ![I2](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20i2.png), ![O](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20o.png),  ![F](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20f.png), ![R](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20r.png), and ![X](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20x.png) can perform spin minis (e.g. L-Spin Mini).
 
 ### Spin Mini
 
