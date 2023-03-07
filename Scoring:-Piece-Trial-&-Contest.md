@@ -57,5 +57,6 @@ All pieces except ![O1](https://raw.githubusercontent.com/mstop4/bomino/main/img
 
 ## Other
 
-|Big Bomb Formation|1|
+||Points|
 |---|---|
+|Big Bomb Formation|1|
