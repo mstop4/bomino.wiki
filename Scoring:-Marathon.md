@@ -15,7 +15,7 @@ These multipliers can stack. If a regular explosion and a big bomb explosion cov
 
 ## Bomb Clears
 
-**Mino Value** = _Base Points per Mino * Level * (Bonus Multipliers)_
+**Mino Value** = _Base Points per Mino * Level * [Bonus Multipliers]_
 
 Bombs also count as 1 mino each. Big Bombs count as 4 minos each.
 
@@ -49,33 +49,36 @@ Bombs also count as 1 mino each. Big Bombs count as 4 minos each.
 
 ## Filled Lines Without Bombs
 
-**Points** = _Base Points * Level * (Back-to-Back multiplier)_
+**Points** = _(Base Points + [Spin Bonus]) * Level * [Back-to-Back Multiplier]_
 
-|Lines|Base Points
-|-----|------|
-|1|100|
-|2|300|
-|3|500|
-|4|800|
-|5|1100|
-|6|1500|
-|7|1900|
-|8|2400|
-|9|2900|
-|10|3500|
-|11|4100|
-|12|4800|
-|13|5500|
-|14|6300|
-|15|7100|
-|16|8000|
-|17|8900|
-|18|9900|
-|19|10900|
-|20|12000|
-|21|13100|
-|22|14300|
-|23|15500|
+### Base Points
+
+|Lines|Base Points|Spin Mini Bonus|Full Spin Bonus
+|-----|------|-----|-----|
+|0|0|+100|+400|
+|1|100|+200|+800|
+|2|300|+400|+1200|
+|3|500|+600|+1600|
+|4|800|+900|+2100|
+|5|1100|+1200|+2600|
+|6|1500|+1600|+3200|
+|7|1900|+2000|+3800|
+|8|2400|+2500|+4500|
+|9|2900|+3000|+5200|
+|10|3500|+3600|+6000|
+|11|4100|+4200|+6800|
+|12|4800|+4900|+7700|
+|13|5500|+5600|+8600|
+|14|6300|+6400|+9600|
+|15|7100|+7200|+10600|
+|16|8000|+8100|+11700|
+|17|8900|+9000|+12800|
+|18|9900|+10000|+14000|
+|19|10900|+11000|+15200|
+|20|12000|+12100|+16500|
+|21|13100|+13200|+17800|
+|22|14300|+14400|+19200|
+|23|15500|+15600|+20600|
 
 ## Other
 
