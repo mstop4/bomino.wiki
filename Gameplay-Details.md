@@ -5,11 +5,11 @@ By default, the game uses the Bomino Rotation System (BMRS), a hybrid of SRS and
 <br/>
 
 ![Fours](https://raw.githubusercontent.com/mstop4/bomino/main/img/fours.png) <br/>
-These use SRS rotations and kicks, with symmetrical kicks for I. O does not rotate or kick.
+These use SRS rotations and kicks, with symmetrical kicks for ![I](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20i.png). ![I](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20o.png) does not rotate or kick.
 <br/>
 
 ![Not Fours](https://raw.githubusercontent.com/mstop4/bomino/main/img/notfours.png) <br/>
-These use BPS rotations with SRS-inspired kicks. Monomino and X do not rotate or kick.
+These use BPS rotations with SRS-inspired kicks. ![O1](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20o1.png) and ![X](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20x.png) do not rotate or kick.
 
 **Note:** BMRS is still a work in progress and may change in future versions.
 
