@@ -1,4 +1,4 @@
-## Notes on Twists and Spins
+## Notes on Twists
 
 In BMRS, all pieces except ![O1](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20o1.png), ![O](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20o.png), and ![X](https://raw.githubusercontent.com/mstop4/bomino/main/img/small%20x.png) can perform full spins (e.g. T-Spin).
 
