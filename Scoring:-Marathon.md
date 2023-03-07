@@ -51,8 +51,6 @@ Bombs also count as 1 mino each. Big Bombs count as 4 minos each.
 
 **Points** = _(Base Points + [Spin Bonus]) * Level * [Back-to-Back Multiplier]_
 
-### Base Points
-
 |Lines|Base Points|Spin Mini Bonus|Full Spin Bonus
 |-----|------|-----|-----|
 |0|0|+100|+400|
