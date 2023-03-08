@@ -47,7 +47,9 @@ Bombs also count as 1 mino each. Big Bombs count as 4 minos each.
 |22|220|230|500|
 |23|230|240|520|
 
-## Filled Lines Without Bombs
+## Frozen Lines
+
+Frozen lines are filled line that do not contain bombs.
 
 **Points** = _(Base Points + [Spin Bonus]) * Level * [Back-to-Back Multiplier]_
 
