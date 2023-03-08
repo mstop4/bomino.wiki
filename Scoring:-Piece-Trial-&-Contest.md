@@ -1,6 +1,6 @@
 ## Line Fills
 
-Lines with and without bombs are scored the same.
+Lines with and without bombs (frozen lines) are scored the same.
 
 |Lines|Points| 
 |-----|------|
