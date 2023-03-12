@@ -13,6 +13,16 @@ These use BPS rotations with SRS-inspired kicks. ![O1](https://raw.githubusercon
 
 **Note:** BMRS is still a work in progress and may change in future versions.
 
+# Top Out Conditions
+
+All game modes use both of the following conditions:
+
+## Block Out
+Pieces normally spawn on rows 21-23. If row 21 is blocked, the piece attempt to spawn on rows 22-24 instead. If the piece still can't spawn, the game ends.
+
+## Lock Out
+If a piece locks completely above row 20, the game ends.
+
 # Movement Behaviours
 * **Delayed Auto Shift (DAS):** 10f
 * **Auto Repeat Rate (ARR):** 2f
