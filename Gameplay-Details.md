@@ -25,6 +25,7 @@ If a piece locks completely above row 20, the game ends.
 
 # Movement Behaviours
 * **Delayed Auto Shift (DAS):** 10f
+* **DAS Cancelling:** Can be toggled on or off
 * **Auto Repeat Rate (ARR):** 2f
 * **Entry Delay (ARE):** 0f
 * **Lock Delay:** 30f
