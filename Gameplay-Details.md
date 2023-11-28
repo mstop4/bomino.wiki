@@ -39,3 +39,6 @@ If a piece locks completely above row 20, the game ends.
 * **Explosion Time:** 31f
 * **Coyote Time:** 15f
 * **Cascade Time:** 1.5f per cell
+
+# Miscellaneous Rules
+* A Quad line fill or higher (4+ lines) will transform the next piece into a full bomb piece.
